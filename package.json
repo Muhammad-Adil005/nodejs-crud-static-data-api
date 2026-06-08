@@ -1,0 +1,17 @@
+{
+  "name": "rest_apis",
+  "version": "1.0.0",
+  "description": "My First Node Js Project",
+  "main": "app.js",
+  "scripts": {
+     "start": "node app.js",
+     "dev": "nodemon app.js",
+     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
